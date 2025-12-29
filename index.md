@@ -77,7 +77,7 @@ Nous pouvons mettre à jour cette politique occasionnellement. La date de derni�
 Pour toute question concernant cette politique de confidentialité :
 
 - Email : [adel.gherbii@gmail.com]
-- Site web : [VOTRE_SITE]
+- Site web : [https://adelgherbi.github.io/folleau-privacy/]
 
 ---
 
