@@ -1,6 +1,6 @@
 # Politique de Confidentialité - Folleau
 
-*Dernière mise à jour : 29 décembre 2025*
+*Dernière mise à jour : 26 novembre 2026*
 
 ## Introduction
 
@@ -24,7 +24,7 @@ Folleau ne collecte, ne transmet et ne stocke **aucune donnée** sur des serveur
 
 - Aucun compte utilisateur requis
 - Aucune donnée envoyée sur Internet
-- Aucun analytics ou tracking
+- Aucun analytics, aucun tracking, aucun rapport de plantage
 - Aucune publicité
 - Aucun accès à vos contacts, localisation ou autres données personnelles
 
@@ -32,10 +32,14 @@ Folleau ne collecte, ne transmet et ne stocke **aucune donnée** sur des serveur
 
 Folleau utilise le microphone de votre appareil pour la reconnaissance vocale. Cette fonctionnalité :
 
-- Fonctionne via les APIs natives d'Apple (Speech Recognition)
-- Ne conserve aucun enregistrement audio
-- N'envoie aucune donnée audio à des serveurs tiers
-- Peut être désactivée en utilisant la saisie manuelle
+- Fonctionne exclusivement via les **APIs natives du système** (Speech Recognition d'Apple sur iOS,
+  reconnaissance vocale de Google sur Android)
+- Ne conserve **aucun enregistrement audio** : Folleau ne reçoit que le texte reconnu, ne l'écrit
+  jamais sur disque et n'en garde rien après la transaction
+- N'envoie aucune donnée audio à Folleau. La reconnaissance est assurée par le service de
+  reconnaissance vocale du système (Apple sur iOS, Google sur Android), qui peut traiter la dictée
+  sur ses propres serveurs ; ce traitement est régi par la politique de confidentialité du fabricant
+- Est entièrement optionnelle : la saisie manuelle permet de tout faire sans microphone
 
 ## Utilisation de la caméra et des photos
 
@@ -76,7 +80,7 @@ Nous pouvons mettre à jour cette politique occasionnellement. La date de derni�
 
 Pour toute question concernant cette politique de confidentialité :
 
-- Email : [adel.gherbii@gmail.com]
+- Email : [adel.gherbi@bshtech.fr]
 - Site web : [https://adelgherbi.github.io/folleau-privacy/]
 
 ---
